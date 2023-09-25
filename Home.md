@@ -2,3 +2,5 @@
 
 This repository contains several programs that I have written to reproduce and expand the concepts presented in the book _Automated Market Makers_ (M. Ottina, P.J. Steffensen, J. Kristensen, 2023)
 
+Image source: https://academy.shrimpy.io/lesson/what-is-an-amm-automated-market-maker
+
